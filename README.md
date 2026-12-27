@@ -3,6 +3,12 @@
 <p align="center">Turn a Notability recording and its slides into a searchable, page-by-page transcript on your computer.</p>
 <p align="center"><a href="docs/guide.md">User guide</a> · <a href="docs/build.md">Build from source</a> · <a href="THIRD_PARTY.md">Third-party software</a></p>
 
+## Download for Mac
+
+**[Download NotaScribe 0.1.0 for Apple Silicon](https://github.com/legojeon/NotaScribe/releases/download/v0.1.0/NotaScribe-macOS-arm64.zip)** · [Release notes and SHA-256](https://github.com/legojeon/NotaScribe/releases/tag/v0.1.0)
+
+Requires macOS 15 or later. Unzip the download, move **NotaScribe.app** to Applications and open it. Both Whisper models are included. The app is locally signed and has no Apple notarization, so macOS may block the first launch. The Windows download is pending on-device testing.
+
 ![NotaScribe desktop window with the file drop area, language selector and queue](docs/app.png)
 
 ## Transcribe a lecture
@@ -32,3 +38,7 @@ The app processes each ZIP separately, reads printed or scanned slides, and uses
 ZIPs can contain private audio, slides and handwriting. Transcripts, review files and the HTML reader may also contain sensitive information. Choose a local output folder if you want to avoid cloud sync. When reporting a problem, use a synthetic example and remove personal file paths.
 
 NotaScribe is an independent project and is not affiliated with Notability.
+
+## License
+
+NotaScribe code is available under the [MIT License](LICENSE). The [third-party software and models](THIRD_PARTY.md) retain their own licenses.

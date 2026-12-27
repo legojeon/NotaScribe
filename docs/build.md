@@ -26,6 +26,8 @@ bash desktop/build-mac.sh
 codesign --verify --deep --strict outputs/desktop/NotaScribe.app
 ```
 
+Run `bash scripts/archive-mac.sh` to create and verify the release ZIP and print its SHA-256 digest.
+
 The bundle includes the models and the Python runtime. Keep the entire app together. Local builds use hard links to the model files, so build on the same filesystem and keep the model weights read-only in use.
 
 ## Cross-build for Windows x64

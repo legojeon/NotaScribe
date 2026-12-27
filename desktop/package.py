@@ -1,5 +1,5 @@
 from pathlib import Path
-import sys,os,shutil,zipfile,hashlib,subprocess
+import sys,os,shutil,zipfile,hashlib,subprocess,plistlib
 src=Path(__file__).resolve().parent
 root=src.parent
 target=root/'outputs'/'desktop'
@@ -25,6 +25,10 @@ def notices(path):
 def mac():
     app=build/'dist'/'NotaScribe.app'
     appres=app/'Contents'/'Resources'
+    info=app/'Contents'/'Info.plist'
+    metadata=plistlib.loads(info.read_bytes())
+    metadata.update(CFBundleShortVersionString='0.1.0',CFBundleVersion='1',LSMinimumSystemVersion='15.0')
+    info.write_bytes(plistlib.dumps(metadata))
     models(appres/'models')
     notices(appres/'licenses')
     shutil.copy2(Path(sys.base_prefix)/'lib'/'python3.13'/'LICENSE.txt',appres/'licenses'/'Python.txt')
