@@ -1,0 +1,11 @@
+altgraph==0.17.5
+imageio-ffmpeg==0.8.2
+macholib==1.16.4
+packaging==26.4
+pillow==13.0.0
+pyinstaller==6.22.3
+pyinstaller-hooks-contrib==2026.11
+pypdfium2==5.16.1
+PySide6_Essentials==6.9.3
+setuptools==84.2.1
+shiboken6==6.9.3

@@ -1,0 +1,15 @@
+imageio_ffmpeg==0.8.2
+pefile==2024.8.26
+pillow==13.0.0
+pypdfium2==5.16.1
+pyside6_essentials==6.9.3
+shiboken6==6.9.3
+typing_extensions==4.16.0
+winrt_runtime==4.2.1
+winrt_windows_foundation==4!10.0.28000.3231
+winrt_windows_foundation_collections==4!10.0.28000.3231
+winrt_windows_globalization==4!10.0.28000.3231
+winrt_windows_graphics_imaging==4!10.0.28000.3231
+winrt_windows_media_ocr==4!10.0.28000.3231
+winrt_windows_storage==4!10.0.28000.3231
+winrt_windows_storage_streams==4!10.0.28000.3231
