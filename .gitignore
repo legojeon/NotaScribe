@@ -25,3 +25,5 @@ __pycache__/
 *.flac
 *.mp4
 *.review.md
+
+!/docs/index.html

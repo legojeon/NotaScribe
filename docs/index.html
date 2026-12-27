@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NotaScribe — Offline lecture transcription for Mac</title>
+  <meta name="description" content="Turn Notability ZIPs and lecture recordings into searchable transcripts matched to PDF slides. Free, open source and offline on Apple Silicon Macs.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://legojeon.github.io/NotaScribe/">
+  <meta property="og:title" content="NotaScribe — Your lectures, page by page.">
+  <meta property="og:description" content="Transcribe Notability recordings and follow along with the slides. Free and offline on your Mac.">
+  <meta property="og:image" content="https://legojeon.github.io/NotaScribe/assets/share.png">
+  <meta property="og:image:alt" content="NotaScribe, offline lecture transcription for Mac">
+  <meta property="og:url" content="https://legojeon.github.io/NotaScribe/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icon.webp">
+  <link rel="preload" href="assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body id="top">
+<svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="apple" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M17.1.6c.1 1.5-.5 2.9-1.4 4-1 1.1-2.3 1.8-3.7 1.7-.1-1.4.5-2.9 1.4-3.9C14.3 1.3 15.9.6 17.1.6Zm4.4 16.9c-.4 1.1-.8 2.1-1.6 3.2-1 1.5-2.1 2.9-3.7 2.8-1.4 0-2-1-3.9-1-1.8 0-2.4 1-3.9 1s-2.7-1.6-3.7-3C2.5 17.2.8 11.3 3.2 8.2 4.3 6.8 6 6 7.9 6c1.5 0 3.1 1 4.2 1 1 0 2.9-1.2 4.7-1.1 1.7.1 3.2.8 4.2 2.2-1.7 1-2.8 2.6-2.8 4.6 0 2.2 1.4 4 3.3 4.8Z"/></symbol>
+  <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.66 22.6c.58.1.79-.25.79-.56v-2.17c-3.23.71-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.2 1.77 1.2 1.04 1.77 2.71 1.26 3.37.96.11-.75.4-1.26.73-1.55-2.58-.29-5.29-1.29-5.29-5.75 0-1.27.45-2.31 1.19-3.12-.12-.3-.51-1.48.11-3.09 0 0 .97-.31 3.19 1.19a11.15 11.15 0 0 1 5.81 0c2.22-1.5 3.19-1.19 3.19-1.19.63 1.61.24 2.79.12 3.09.74.81 1.19 1.85 1.19 3.12 0 4.47-2.71 5.45-5.3 5.74.42.36.79 1.07.79 2.16v3.19c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+  <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M12 6c-3-2-6-2.5-10-1.5v14c4-1 7-.5 10 1.5 3-2 6-2.5 10-1.5v-14C18 3.5 15 4 12 6Zm0 0v14"/></symbol>
+  <symbol id="lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7.5 10V7a4.5 4.5 0 0 1 9 0v3M12 15v2"/></symbol>
+  <symbol id="pages" viewBox="0 0 24 24"><rect x="7" y="2" width="14" height="17" rx="2.5"/><path d="M3 6v13a3 3 0 0 0 3 3h11M11 7h6m-6 4h6m-6 4h3"/></symbol>
+  <symbol id="wave" viewBox="0 0 24 24"><path d="M2 11v3m4-7v11m4-15v18m4-13v8m4-11v14m4-9v4"/></symbol>
+</svg>
+<a class="skip" href="#content">Skip to content</a>
+<header>
+  <div class="wrap topbar">
+    <a class="logo" href="#top"><img width="42" height="42" src="assets/icon.webp" alt="">NotaScribe</a>
+    <nav aria-label="Main" id="navigation">
+      <a href="#how">How it works</a>
+      <a href="#preview">Preview</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="repo" href="https://github.com/legojeon/NotaScribe"><svg aria-hidden="true"><use href="#github"/></svg>GitHub<svg class="out" aria-hidden="true"><use href="#out"/></svg></a>
+    <button class="menu" type="button" aria-label="Toggle navigation" aria-controls="navigation" aria-expanded="false"><svg aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  </div>
+</header>
+<main id="content">
+  <div class="hero">
+    <div class="wrap stage">
+      <div class="pitch">
+        <h1>Your lectures,<br><span>page by page.<svg class="underline" viewBox="0 0 475 26" preserveAspectRatio="none" aria-hidden="true"><path fill="#ffce38" stroke="none" d="M6 20Q166 -6 422 7Q446 8 468 13C475 15 474 19 467 18Q268 4 54 23L7 26Q-3 25 6 20Z"/><path fill="none" stroke="#ffce38" stroke-width="3.5" d="M176 20Q284 10 417 20"/></svg></span></h1>
+        <p>Turn Notability recordings into searchable transcripts that follow your PDF slides. Free and open source for Mac.</p>
+        <div class="actions">
+          <a class="download" href="https://github.com/legojeon/NotaScribe/releases/download/v0.1.0/NotaScribe-macOS-arm64.zip"><svg aria-hidden="true"><use href="#apple"/></svg>Download for Mac</a>
+          <a class="sample" href="#preview"><svg aria-hidden="true"><use href="#book"/></svg>View sample</a>
+        </div>
+        <p class="metadata">Apple Silicon <i>·</i> macOS 15+ <i>·</i> <a href="https://github.com/legojeon/NotaScribe/releases/tag/v0.1.0">v0.1.0</a> <i>·</i> 1.65 GB</p>
+      </div>
+      <div class="art" aria-hidden="true">
+        <img class="object" src="assets/notes.webp" width="1280" height="1254" alt="" fetchpriority="high">
+        <svg class="rays" viewBox="0 0 74 72"><path d="M9 43 33 50M20 15 43 35M53 4l5 23"/></svg>
+        <svg class="spark" viewBox="0 0 72 85"><path d="M40 8Q37 40 8 48q29-3 32 27 3-30 28-35Q40 42 40 8Z"/><path d="M13 2q0 11-10 13 10 0 11 11 1-11 10-13Q14 13 13 2Z"/></svg>
+        <svg class="loop" viewBox="0 0 160 92"><path d="M4 74c21-2 55-10 71-26 22-22 0-40-12-20-18 28 38 58 88-4"/></svg>
+        <svg class="stars" viewBox="0 0 56 58"><path d="M27 4Q25 26 4 29q21 1 23 24 3-22 24-25Q30 26 27 4Z"/></svg>
+      </div>
+    </div>
+  </div>
+  <section class="wrap features" aria-label="Features">
+    <div><span class="icon"><svg aria-hidden="true"><use href="#lock"/></svg></span><div><h2>Private by design</h2><p>Works offline, with no uploads or account required.</p></div></div>
+    <div><span class="icon"><svg aria-hidden="true"><use href="#pages"/></svg></span><div><h2>Matched to your slides</h2><p>Read the transcript alongside the relevant PDF page.</p></div></div>
+    <div><span class="icon"><svg aria-hidden="true"><use href="#wave"/></svg></span><div><h2>Korean &amp; English</h2><p>Auto follows both languages, even in the same lecture.</p></div></div>
+  </section>
+  <section class="preview block" id="preview">
+    <div class="wrap">
+      <div class="eyebrow">Sample transcript</div>
+      <h2>Follow along with the slides.</h2>
+      <p>Flip through a sample lecture to see how the pages and transcript fit together.</p>
+      <div class="reader" aria-label="Sample lecture on sound waves" role="region">
+        <div class="toolbar">
+          <span><svg aria-hidden="true"><use href="#book"/></svg>Physics of sound</span>
+          <div class="pager" hidden>
+            <button type="button" aria-label="Previous page" disabled><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+            <output>1 / 3</output>
+            <button type="button" aria-label="Next page"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+          </div>
+        </div>
+        <article>
+          <div class="slide">
+            <small>Physics 101 &nbsp; / &nbsp; 01</small><h3>Sound waves</h3>
+            <svg viewBox="0 0 400 142" role="img" aria-label="A repeating wave with a marked period">
+              <path class="axis" d="M6 80H394M76 20v110M236 20v110"/>
+              <path class="sine" d="M6 96C43 138 52 38 76 38s50 84 80 84 50-84 80-84 50 84 80 84 50-84 78-84"/>
+              <path class="dimension" d="M76 18h160m-151-6-9 6 9 6m142 0 9-6-9-6"/>
+              <text x="156" y="13">one cycle</text>
+            </svg>
+          </div>
+          <div class="speech"><small>Page 1</small><p>Imagine plucking a guitar string. As it moves back and forth, it pushes and pulls on the air around it. That change in pressure travels to your ear as a <mark>sound wave</mark>.</p><p>Look at the two peaks in this diagram. From one peak to the next, the pattern goes through one full cycle.</p></div>
+        </article>
+        <article>
+          <div class="slide"><small>Physics 101 &nbsp; / &nbsp; 02</small><h3>Frequency and pitch</h3>
+            <svg viewBox="0 0 400 142" role="img" aria-label="Two waves of different frequencies over the same time">
+              <path class="axis" d="M6 40H394M6 110H394"/>
+              <path class="sine" d="M8 40q24-57 48 0t48 0 48 0 48 0 48 0 48 0 48 0 48 0"/>
+              <path class="sine teal" d="M8 110q12-57 24 0t24 0 24 0 24 0 24 0 24 0 24 0 24 0 24 0 24 0 24 0 24 0 24 0 24 0 24 0 24 0"/>
+            </svg>
+          </div>
+          <div class="speech"><small>Page 2</small><p lang="ko">두 그림을 비교해 볼게요. 같은 시간 동안 아래쪽 파동은 위쪽보다 두 배 더 많이 진동하죠. 이때 1초에 몇 번 진동하는지를 <mark>frequency</mark>, 즉 주파수라고 합니다.</p><p>We measure frequency in hertz. If we double the frequency of a pure tone, we hear it one octave higher.</p></div>
+        </article>
+        <article>
+          <div class="slide"><small>Physics 101 &nbsp; / &nbsp; 03</small><h3>Amplitude and volume</h3>
+            <svg viewBox="0 0 400 142" role="img" aria-label="Two waves of equal frequency but different amplitudes">
+              <path class="axis" d="M6 73H394"/>
+              <path class="sine" d="M8 73q24-116 48 0t48 0 48 0 48 0 48 0 48 0 48 0 48 0"/>
+              <path class="sine teal" d="M8 73q24-34 48 0t48 0 48 0 48 0 48 0 48 0 48 0 48 0"/>
+            </svg>
+          </div>
+          <div class="speech"><small>Page 3</small><p>Now pluck the same string a little harder. You still hear the same note, but it sounds louder. What changed?</p><p>The peaks are taller. The <mark>amplitude</mark> of the pressure wave has increased, while the spacing between the peaks has stayed the same.</p></div>
+        </article>
+      </div>
+      <p class="fine">Illustrative example. NotaScribe estimates page breaks from the speech and PDF content.</p>
+    </div>
+  </section>
+  <section class="wrap how block" id="how">
+    <div>
+      <div class="eyebrow">How it works</div>
+      <h2>From ZIP to transcript.</h2>
+      <ol>
+        <li><h3>Export from Notability</h3><p>Choose PDF and include recordings. Keep the exported ZIP intact.</p></li>
+        <li><h3>Drop the ZIP into NotaScribe</h3><p>Leave the language on <strong>Auto</strong>. Add multiple ZIPs to process lectures one at a time.</p></li>
+        <li><h3>Open your notes</h3><p>Click <strong>Open result</strong> to read along with a matched PDF or edit the transcript in a text editor.</p></li>
+      </ol>
+      <a class="textlink" href="https://github.com/legojeon/NotaScribe/blob/main/docs/guide.md">Read the full guide <svg aria-hidden="true"><use href="#out"/></svg></a>
+    </div>
+    <figure><a href="app.png" aria-label="Open the full-size screenshot of NotaScribe"><img src="app.png" width="1410" height="987" loading="lazy" alt="NotaScribe desktop window with the file drop area, Auto language setting and processing queue"></a></figure>
+  </section>
+  <section class="block faq" id="faq">
+    <div class="wrap">
+      <div><div class="eyebrow">FAQ</div><h2>Common questions</h2></div>
+      <div>
+        <details id="install"><summary>How do I install NotaScribe on my Mac?</summary><p>Use an Apple Silicon Mac running macOS 15 or later. Unzip the download and drag NotaScribe.app into Applications. Both speech models are included in the 1.65 GB download.</p><p>This release is locally signed and has no Apple notarization. macOS may block the first launch. Check the <a href="https://github.com/legojeon/NotaScribe/releases/tag/v0.1.0">release notes and SHA-256</a> and review <a href="https://support.apple.com/en-us/102445">Apple’s safety guidance</a> before opening it.</p></details>
+        <details><summary>Is it free? What happens to my files?</summary><p>NotaScribe is free and open source. Whisper runs on your Mac without an account, subscription or API key. Recordings and slides stay on your device unless you use a synced folder or share them yourself.</p></details>
+        <details><summary>Can I use audio without a Notability ZIP?</summary><p>Yes. Drop in MP3, WAV, M4A or other supported audio files to get a text transcript. For the side-by-side reader, include one PDF in the ZIP with the audio. The reader needs at least one matching page.</p></details>
+        <details><summary>How accurate are page matches?</summary><p>NotaScribe compares words, headings and slide order. It cannot tell when you wrote each note. A skipped slide or an off-topic discussion can make the match uncertain. You can adjust the page headings in the TXT file.</p></details>
+        <details><summary>Should I enable Full second pass?</summary><p>Start with it off. The app already rechecks uncertain passages. Turn it on to revisit the entire recording, including quiet gaps. It takes longer and may introduce new errors. Check names, dates and numbers against the audio.</p></details>
+        <details><summary>Can I download it for Windows?</summary><p>The Windows x64 build is still awaiting testing on a Windows PC. The current download is for Apple Silicon Macs. Check <a href="https://github.com/legojeon/NotaScribe/releases">GitHub Releases</a> for updates.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap"><a class="logo" href="#top"><img width="32" height="32" src="assets/icon.webp" alt="">NotaScribe</a>
+    <p>Independent project. No affiliation with Notability.</p>
+    <a href="https://github.com/legojeon/NotaScribe/blob/main/LICENSE">MIT License</a>
+    <a href="https://github.com/legojeon/NotaScribe/issues">Report an issue <svg aria-hidden="true"><use href="#out"/></svg></a>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,7 +1,7 @@
 <p align="center"><img src="desktop/mark.png" width="100" alt="NotaScribe icon"></p>
 <h1 align="center">NotaScribe</h1>
 <p align="center">Turn a Notability recording and its slides into a searchable, page-by-page transcript on your computer.</p>
-<p align="center"><a href="docs/guide.md">User guide</a> · <a href="docs/build.md">Build from source</a> · <a href="THIRD_PARTY.md">Third-party software</a></p>
+<p align="center"><a href="https://legojeon.github.io/NotaScribe/">Website and sample transcript</a> · <a href="docs/guide.md">User guide</a> · <a href="docs/build.md">Build from source</a> · <a href="THIRD_PARTY.md">Third-party software</a></p>
 
 ## Download for Mac
 
